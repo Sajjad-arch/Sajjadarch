@@ -1,16 +1,54 @@
 # 💫 About Me:
-🔭 I’m currently studying in Computer science & engineering (CSE) at Southeast university.<br>🌱 I’m currently learning cpp& python <br>
+```md
+🎓 CSE Student @ Southeast University (SEU)
 
+🔐 Aspiring Cybersecurity Engineer
+🤖 Exploring AI & Machine Learning
+💻 C • C++ • Java • Python • DSA
+🚀 Building projects, solving problems, and learning every day.
+```
+```md
+# Hi, I'm Sajjadul Islam 👋
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/sajjadul.islam.39108) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://bd.linkedin.com/in/sajjadul-islam-03219b314) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sajjadulislam870@gmail.com) 
+I'm an undergraduate **Computer Science & Engineering (CSE)** student at **Southeast University (SEU)**. My academic journey focuses on building strong fundamentals in computer science while developing practical skills through programming, algorithms, and software development projects.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Sajjad-arch &theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Sajjad-arch &theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Sajjad-arch &theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## 🎓 Academic Focus
+- Computer Science & Engineering (CSE)
+- Currently completed through the 6th semester
+- Strong interest in software development and problem solving
+- Building a foundation for advanced study in Cybersecurity and AI
+
+## 💻 Programming Languages
+- C
+- C++
+- Java
+- Python
+
+## 📚 Areas of Interest
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- Computer Networks
+- Operating Systems
+- Database Systems
+- Cybersecurity
+- Artificial Intelligence & Machine Learning
+
+## 🚀 Current Goal
+Continuously improving my programming skills by building projects, practicing algorithms, and exploring modern security technologies.
+
+---
+
+### 📂 Featured Projects
+- 🔹 Project 1: *Coming Soon*
+- 🔹 Project 2: *Coming Soon*
+- 🔹 Project 3: *Coming Soon*
+
+### 🌐 Connect with Me
+- LinkedIn: **[Your LinkedIn Profile]**
+- Portfolio: **[Your Portfolio]**
+- Email: **[Your Email]**
+```
+
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=Sajjad-arch &theme=radical&no-frame=false&no-bg=true&margin-w=4)
